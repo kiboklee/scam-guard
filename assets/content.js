@@ -328,12 +328,12 @@
     { org: '한국인터넷진흥원(KISA)', tel: '118', url: 'https://www.kisa.or.kr', note: '스미싱·해킹 상담, 문자 스팸 신고', tag: '전화·사이트' },
     { org: '서민금융콜센터', tel: '1397', url: '', note: '정책 서민금융 상담 (평일 09:00~20:00)', tag: '전화' },
     { org: '경찰청 사이버범죄 신고시스템(ECRM)', tel: '', url: 'https://ecrm.police.go.kr', note: '스미싱·사이버 사기 신고 접수', tag: '사이트' },
-    { org: '보이스피싱 지킴이 (금융감독원)', tel: '', url: 'https://www.fss.or.kr/fss/main/sub1voice.do?menuNo=200012', note: '보이스피싱 수법 · 대처 방법 안내', tag: '사이트' },
+    { org: '보이스피싱 지킴이 (금융감독원)', tel: '', url: 'https://www.fss.or.kr/fss/main/sub1voice.do?menuNo=200012', note: '보이스피싱 수법 · 대처 방법 안내', tag: '사이트', linkLabel: '보이스피싱 지킴이 열기' },
     { org: '보호나라 (KISA)', tel: '', url: 'https://www.boho.or.kr', note: '악성앱 · 해킹 피해 신고', tag: '사이트' },
     { org: '어카운트인포', tel: '', url: 'https://www.payinfo.or.kr', note: '내 명의 계좌 조회 (계좌정보통합관리서비스)', tag: '사이트' },
     { org: '엠세이퍼 (명의도용방지서비스)', tel: '', url: 'https://www.msafer.or.kr', note: '휴대폰 개통 내역 확인 · 명의도용 차단', tag: '사이트' },
     { org: '파인 (금융감독원)', tel: '', url: 'https://fine.fss.or.kr', note: '제도권 금융회사 · 상품 조회', tag: '사이트' },
-    { org: '정책서민금융 안내 (금융감독원)', tel: '', url: 'https://www.fss.or.kr/fss/main/contents.do?menuNo=201227', note: '서민대출 사칭 확인', tag: '사이트' }
+    { org: '정책서민금융 안내 (금융감독원)', tel: '', url: 'https://www.fss.or.kr/fss/main/contents.do?menuNo=201227', note: '서민대출 사칭 확인', tag: '사이트', linkLabel: '정책서민금융 안내 열기' }
   ];
 
   /* ── 돈을 보내기 전 3가지 확인 ──────────────────────────────────────── */

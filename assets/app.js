@@ -151,17 +151,17 @@
     var box = $('#contact-list');
     if (!box) return;
     box.innerHTML = (C.CONTACTS || []).map(function (c) {
-      var links = '';
+      var links = '', host = '';
       if (c.tel) links += '<a class="btn btn-danger" href="tel:' + esc(c.tel) + '">' + esc(c.tel) + ' 전화</a>';
       if (c.url) {
-        var host = '';
         try { host = new URL(c.url).hostname; } catch (e) { host = ''; }
         links += '<a class="btn btn-ghost" href="' + esc(c.url) + '" target="_blank" rel="noopener">' +
-          esc(host ? host + ' 열기' : '사이트 열기') + '</a>';
+          (c.linkLabel ? esc(c.linkLabel) : '사이트 열기') + '</a>';
       }
       return '<li class="contact"><div class="contact-org">' + esc(c.org) +
         (c.tag ? '<span class="tag">' + esc(c.tag) + '</span>' : '') + '</div>' +
         '<div class="contact-note">' + esc(c.note) + '</div>' +
+        (host ? '<div class="contact-url">' + esc(host) + '</div>' : '') +
         '<div class="contact-links">' + links + '</div></li>';
     }).join('');
   }
