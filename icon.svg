@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="사기 감별기">
+  <rect width="192" height="192" rx="42" fill="#0A1729"/>
+  <path d="M96 28l52 20v42c0 34-22 62-52 74-30-12-52-40-52-74V48l52-20z"
+        fill="#14305A" stroke="#93C5FD" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="92" cy="86" r="24" fill="none" stroke="#FDE68A" stroke-width="10"/>
+  <path d="M110 104l20 20" stroke="#FDE68A" stroke-width="12" stroke-linecap="round"/>
+  <path d="M76 138h40" stroke="#93C5FD" stroke-width="8" stroke-linecap="round"/>
+</svg>

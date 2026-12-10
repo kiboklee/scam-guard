@@ -1,0 +1,17 @@
+{
+  "name": "사기 감별기 — 문자·카톡·링크 검사",
+  "short_name": "사기 감별기",
+  "description": "문자·카카오톡·링크의 사기 신호를 100% 규칙으로만 판별합니다. AI 추측 없음, 서버 전송 없음.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F2F5F9",
+  "theme_color": "#0A1729",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
