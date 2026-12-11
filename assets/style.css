@@ -433,7 +433,7 @@ mark.hc { background: #FEF3C7; color: #78350F; font-weight: 800; border-radius: 
   background: var(--navy); color: var(--white); font-size: .76rem; font-weight: 900;
 }
 .cross-title { font-size: 1.16rem; font-weight: 900; color: var(--navy); margin: 0 0 8px; }
-.cross-desc { margin: 0 0 14px; font-size: .92rem; color: #334155; }
+.cross-desc { margin: 0 0 14px; font-size: .92rem; color: #334155; text-wrap: balance; }
 .cross-actions { display: grid; gap: 10px; }
 .cross-btn {
   display: flex; align-items: center; justify-content: center; text-align: center;
@@ -448,7 +448,7 @@ mark.hc { background: #FEF3C7; color: #78350F; font-weight: 800; border-radius: 
 .cross-kakao { background: #FEE500; color: #3C1E1E; }
 .cross-kakao:hover { background: #F2D900; color: #3C1E1E; }
 .cross-btn:active { transform: translateY(1px); }
-.cross-note { margin: 12px 0 0; font-size: .8rem; color: var(--muted); }
+.cross-note { margin: 12px 0 0; font-size: .8rem; color: var(--muted); text-wrap: balance; }
 @media (min-width: 561px) {
   .cross-actions { grid-template-columns: 1fr 1fr; }
 }
