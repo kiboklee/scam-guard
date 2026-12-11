@@ -416,7 +416,42 @@ mark.hc { background: #FEF3C7; color: #78350F; font-weight: 800; border-radius: 
 .contact-links .btn { min-height: 44px; padding: 6px 12px; font-size: .86rem; }
 .tag { font-size: .72rem; font-weight: 900; color: #FFF; background: var(--navy-2); border-radius: 6px; padding: 2px 7px; margin-left: 6px; }
 
-/* ── 꼬리말 ─────────────────────────────────────────────────────────── */
+/* ── 내비서 AI 연결 ───────────────────────────────────────────────── */
+.naebi-inline {
+  margin: 12px 0 0; padding: 12px 14px; background: var(--blue-bg);
+  border-radius: 10px; font-size: .86rem; font-weight: 700; color: #1E3A8A;
+}
+.naebi-cross { margin: 22px auto 0; }
+.cross-card {
+  background: linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 100%);
+  color: var(--white); border-radius: var(--radius); padding: 20px 18px; box-shadow: var(--shadow);
+}
+.cross-kicker {
+  display: inline-block; margin: 0 0 10px; padding: 3px 10px; border-radius: 999px;
+  background: #FBBF24; color: #22190A; font-size: .76rem; font-weight: 900;
+}
+.cross-title { font-size: 1.16rem; font-weight: 900; color: var(--white); margin: 0 0 8px; }
+.cross-desc { margin: 0 0 14px; font-size: .92rem; color: #CBD5E1; }
+.cross-actions { display: grid; gap: 10px; }
+.cross-btn {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  min-height: 56px; padding: 14px; border-radius: 12px;
+  font-size: 1rem; font-weight: 900; text-decoration: none;
+}
+.cross-primary {
+  background: linear-gradient(135deg, #12A17C, #0A6B52); color: var(--white);
+  box-shadow: 0 8px 18px rgba(10, 107, 82, .3);
+}
+.cross-primary:hover { color: var(--white); background: linear-gradient(135deg, #0F8E6D, #075341); }
+.cross-kakao { background: #FEE500; color: #3C1E1E; }
+.cross-kakao:hover { background: #F2D900; color: #3C1E1E; }
+.cross-btn:active { transform: translateY(1px); }
+.cross-note { margin: 12px 0 0; font-size: .8rem; color: #94A3B8; }
+@media (min-width: 561px) {
+  .cross-actions { grid-template-columns: 1fr 1fr; }
+}
+
+/* ── 꼬리말 ──────────────────────────────────────────────────────── */
 .site-foot {
   background: var(--navy); color: #CBD5E1; padding: 24px 0 32px; margin-top: 8px;
   font-size: .86rem;
@@ -442,7 +477,7 @@ mark.hc { background: #FEF3C7; color: #78350F; font-weight: 800; border-radius: 
 }
 
 @media print {
-  .site-head, .tabs, .input-card, .examples-card, .selftest, .result-actions, .foot-tip { display: none; }
+  .site-head, .tabs, .input-card, .examples-card, .selftest, .result-actions, .foot-tip, .naebi-cross, .naebi-inline { display: none; }
   body { background: #fff; }
   .card, .verdict { box-shadow: none; }
 }
