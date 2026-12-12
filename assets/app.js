@@ -292,7 +292,7 @@
       '<div class="hits"><h3>걸린 신호와 근거 ' + res.rules.length + '개</h3>' + hits + '</div>' +
       urls + hl + actions +
       '<p class="naebi-inline">수상한 전화·방문이 이어지면 혼자 판단하지 마세요. ' +
-      '<a href="https://kiboklee.github.io/iutcall-ai/">내비서 AI</a>에서 사람에게 확인·부탁하거나 ' +
+      '<a href="https://kiboklee.github.io/iutcall-ai/">딱콜 AI</a>에서 사람에게 확인·부탁하거나 ' +
       '<a href="https://pf.kakao.com/_McwxmX" target="_blank" rel="noopener">카톡 상담</a>을 받을 수 있어요.</p>';
   }
 

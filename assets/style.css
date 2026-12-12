@@ -416,7 +416,7 @@ mark.hc { background: #FEF3C7; color: #78350F; font-weight: 800; border-radius: 
 .contact-links .btn { min-height: 44px; padding: 6px 12px; font-size: .86rem; }
 .tag { font-size: .72rem; font-weight: 900; color: #FFF; background: var(--navy-2); border-radius: 6px; padding: 2px 7px; margin-left: 6px; }
 
-/* ── 내비서 AI 연결 ───────────────────────────────────────────────── */
+/* ── 딱콜 AI 연결 ───────────────────────────────────────────────── */
 .naebi-inline {
   margin: 12px 0 0; padding: 12px 14px; background: var(--blue-bg);
   border-radius: 10px; font-size: .86rem; font-weight: 700; color: #1E3A8A;
